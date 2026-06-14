@@ -1,0 +1,49 @@
+# Phishing Detection System – Local Blacklist
+# Format: one domain per line (no scheme, no path)
+# Lines starting with '#' are ignored.
+#
+# This list contains well-known phishing/malware domains for demonstration.
+# In production, supplement this with a live threat-intelligence feed.
+
+# ── Classic phishing domains ─────────────────────────────────────────────────
+paypa1.com
+paypal-secure-login.com
+paypal-login-update.com
+appleid-verify.com
+apple-id-support.com
+microsoft-alert.com
+google-account-verify.com
+facebook-login-secure.com
+amazon-order-confirm.com
+netflix-billing-update.com
+
+# ── Banking phishing ──────────────────────────────────────────────────────────
+wellsfargo-login-secure.com
+chase-secure-login.com
+bankofamerica-verify.com
+citibank-alert-login.com
+hsbc-online-secure.com
+
+# ── Crypto phishing ───────────────────────────────────────────────────────────
+coinbase-support-verify.com
+binance-secure-account.com
+metamask-alert.com
+wallet-connect-login.com
+
+# ── Common phishing patterns ──────────────────────────────────────────────────
+secure-account-login.com
+verify-your-account.com
+update-billing-info.com
+account-suspended-verify.com
+login-verification-required.com
+confirm-your-identity.com
+
+# ── Known malware/phishing hosts (public threat intel examples) ───────────────
+phishing-site-demo.com
+known-phishing-site.com
+malware-host-example.com
+credential-harvester.net
+fake-login-page.ru
+suspicious-domain.xyz
+evil-redirect.top
+scam-payment.online
